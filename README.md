@@ -9,6 +9,10 @@
   <img src="https://img.shields.io/badge/That%20Curious%20Tech%20Enthusiast-22D3EE?style=for-the-badge&labelColor=020617" />
 </p>
 
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=Ujas-Goti&style=for-the-badge" alt="Profile Views" />
+</p>
+
 ---
 
 ## 🌌 About Me
