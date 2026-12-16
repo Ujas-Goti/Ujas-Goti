@@ -79,34 +79,47 @@ The longer writeups are on [ujasgoti.dev](https://www.ujasgoti.dev/).
 **Python Backend Engineer (Contract) — NEU Infotech**  
 June 2025 – May 2026 · Remote
 
-- Built Python APIs on PostgreSQL for a product that was still in stealth.
-- Moved background work to Kafka, with retries for failed messages.
-- Deployed with Docker and Kubernetes, and tested the API and database before release.
+- Built Python services and REST APIs on PostgreSQL, including the tables and queries those endpoints used.
+- Moved background work to Kafka so failed jobs retry instead of getting dropped.
+- Deployed the services with Docker and Kubernetes, and ran API and database tests before release.
 
 **Software Engineering Fellow — Headstarter AI**  
-July 2024 – September 2024 · Remote
+July 2024 – September 2024 · San Francisco, CA (Hybrid)
 
-- Shipped 8+ features in Java, Python, and JavaScript and went through 20+ code reviews.
-- Wrote unit, integration, and regression tests that ran in CI.
-- Tested Gemini and Claude API responses for accuracy and latency before release.
+- Shipped 8+ features in Python, Java, and JavaScript across Agile sprints, with 20+ code reviews and CI passing before merge.
+- Wrote unit, integration, and regression tests in a Git-based CI workflow to keep releases stable.
+- Tracked accuracy and latency on Claude and Gemini integrations and caught regressions before release.
 
-**Software Engineering Intern — KIT Solutions**  
-June 2022 – August 2022 · Surat, India
+**Software Engineer Intern — KIT Solutions**  
+June 2022 – August 2022 · India (Remote)
 
-- Built 5+ REST APIs in Java and Python on SQL databases, with tests for each endpoint.
+- Built 5+ REST APIs in Java and Python against SQL databases and documented JSON contracts for other services.
+- Used logs, API paths, and automated API tests to find staging defects and fix them before release.
 
-**President — GDG on Campus, CSUEB**  
-August 2024 – December 2026
+**Co President — GDG on Campus, CSUEB**  
+September 2026 – December 2026 · Hayward, CA
 
-- Grew the chapter from 300 to 570 members and ran 11 workshops.
-- Taught a 7-session Google ADK workshop, and Mastering Google ADK for 40 people in September 2026.
-- Co-led the GMIS CAHSI machine learning workshop in Albuquerque in September 2026 for 500 attendees.
+**President / Lead — GDG on Campus, CSUEB**  
+June 2024 – August 2026 · Hayward, CA (Hybrid)
 
-**Co-Founder & Co-President — HackHayward**  
-June 2024 – Present
+- Organized hands-on workshops on Google Gemini, Vertex AI, and agentic AI tooling, reaching 100+ students across CSUEB's CS department.
+- Secured industry speaker and sponsor partnerships by direct-pitching engineers and founders at Google, AWS, and Bay Area companies.
+- Grew the active community from 300 to 580+ members in under a year by running hands-on build sessions over passive lectures.
+- Managed 4 team leads across Technical, Finance, Operations, and Marketing, driving weekly syncs and quarterly planning.
 
-- Raised $38,000 over two years.
-- Helped run events for 200+ attendees, with 21 judges and 2 keynote speakers.
+**Co-Founder, Co-President — HackHayward**  
+June 2025 – December 2026 · Hayward, CA (On-site)
+
+- Leading HackHayward's second annual hackathon, overseeing Technical, Marketing, Logistics and Operations, and Outreach teams.
+
+**Co-Founder, Vice President — HackHayward**  
+June 2024 – June 2025 · Hayward, CA (Hybrid)
+
+- Co-founded HackHayward, a nonprofit leveraging cloud computing, AI, and software development to help students collaboratively solve real-world problems.
+- Secured $18K in funding for HackHayward 2025, building partnerships with Google, AWS, Groq, and Perplexity AI from zero.
+- Coordinated 11 judges and 2 keynote speakers and delivered a 200+ person hackathon, the organization's inaugural event.
+- Built the first sponsor pipeline by cold outreach to tech companies, converting early conversations into paid partnerships.
+- Ran logistics across the venue, food, sponsor booths, and participant check-in for the inaugural 200+ attendee event.
 
 ## Education
 
