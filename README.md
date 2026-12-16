@@ -1,8 +1,10 @@
 <div align="center">
 
-# Ujas Goti
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,100:22D3EE&height=140&section=header&text=Ujas%20Goti&fontSize=42&fontColor=22D3EE&animation=fadeIn" width="100%" alt="Ujas Goti" />
 
-Software engineer. Backend, full stack, and AI.
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=1000&color=22D3EE&center=true&vCenter=true&width=900&lines=Software+engineer;Backend%2C+full+stack%2C+and+AI;LLMs+and+neural+networks" alt="Software engineer. Backend, full stack, and AI." />
+
+<img src="https://komarev.com/ghpvc/?username=Ujas-Goti&style=for-the-badge&color=22D3EE&label=PROFILE+VIEWS" alt="Profile views" />
 
 [ujasgoti.dev](https://www.ujasgoti.dev/) · [LinkedIn](https://www.linkedin.com/in/ujas-goti/) · [Email](mailto:ujaskgoti@gmail.com)
 
