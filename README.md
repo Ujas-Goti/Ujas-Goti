@@ -76,8 +76,8 @@ The longer writeups are on [ujasgoti.dev](https://www.ujasgoti.dev/).
 
 ## Experience
 
-**Python Backend Engineer (Contract) — NEU Infotech**  
-June 2025 – May 2026 · Remote
+**Python Backend Engineer (Contract) — [NEU Infotech](https://www.neuinfotech.com/)**  
+February 2025 – May 2026 · Remote
 
 - Built Python APIs on PostgreSQL for a product that was still in stealth.
 - Moved background work to Kafka, with retries for failed messages.
