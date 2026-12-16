@@ -96,30 +96,18 @@ June 2022 – August 2022 · India (Remote)
 - Built 5+ REST APIs in Java and Python against SQL databases and documented JSON contracts for other services.
 - Used logs, API paths, and automated API tests to find staging defects and fix them before release.
 
-**Co President — GDG on Campus, CSUEB**  
-September 2026 – December 2026 · Hayward, CA
+**President — GDG on Campus, CSUEB**  
+August 2024 – December 2026
 
-**President / Lead — GDG on Campus, CSUEB**  
-June 2024 – August 2026 · Hayward, CA (Hybrid)
+- Grew the chapter from 300 to 570 members and ran 11 workshops.
+- Taught a 7-session Google ADK workshop, and Mastering Google ADK for 40 people in September 2026.
+- Co-led the GMIS CAHSI machine learning workshop in Albuquerque in September 2026 for 500 attendees.
 
-- Organized hands-on workshops on Google Gemini, Vertex AI, and agentic AI tooling, reaching 100+ students across CSUEB's CS department.
-- Secured industry speaker and sponsor partnerships by direct-pitching engineers and founders at Google, AWS, and Bay Area companies.
-- Grew the active community from 300 to 580+ members in under a year by running hands-on build sessions over passive lectures.
-- Managed 4 team leads across Technical, Finance, Operations, and Marketing, driving weekly syncs and quarterly planning.
+**Co-Founder & Co-President — HackHayward**  
+June 2024 – Present
 
-**Co-Founder, Co-President — HackHayward**  
-June 2025 – December 2026 · Hayward, CA (On-site)
-
-- Leading HackHayward's second annual hackathon, overseeing Technical, Marketing, Logistics and Operations, and Outreach teams.
-
-**Co-Founder, Vice President — HackHayward**  
-June 2024 – June 2025 · Hayward, CA (Hybrid)
-
-- Co-founded HackHayward, a nonprofit leveraging cloud computing, AI, and software development to help students collaboratively solve real-world problems.
-- Secured $18K in funding for HackHayward 2025, building partnerships with Google, AWS, Groq, and Perplexity AI from zero.
-- Coordinated 11 judges and 2 keynote speakers and delivered a 200+ person hackathon, the organization's inaugural event.
-- Built the first sponsor pipeline by cold outreach to tech companies, converting early conversations into paid partnerships.
-- Ran logistics across the venue, food, sponsor booths, and participant check-in for the inaugural 200+ attendee event.
+- Raised $38,000 over two years.
+- Helped run events for 200+ attendees, with 21 judges and 2 keynote speakers.
 
 ## Education
 
