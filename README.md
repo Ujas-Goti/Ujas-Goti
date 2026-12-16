@@ -122,4 +122,4 @@ August 2019 – May 2022 · GPA 9.8 / 10
 November 26, 2026 · [Certificate](./AI-Literacy-IBM-SkillsBuild.pdf) · [Verify](https://www.credly.com/go/aLu5bMpv)
 
 **Introduction to Generative AI Learning Path — Google Cloud**  
-August 2024
+August 2024 · [Verify](https://www.coursera.org/account/accomplishments/specialization/FIFZR0TGWWLV)
