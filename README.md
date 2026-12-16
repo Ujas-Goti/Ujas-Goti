@@ -79,22 +79,21 @@ The longer writeups are on [ujasgoti.dev](https://www.ujasgoti.dev/).
 **Python Backend Engineer (Contract) — NEU Infotech**  
 June 2025 – May 2026 · Remote
 
-- Built Python services and REST APIs on PostgreSQL, including the tables and queries those endpoints used.
-- Moved background work to Kafka so failed jobs retry instead of getting dropped.
-- Deployed the services with Docker and Kubernetes, and ran API and database tests before release.
+- Built Python APIs on PostgreSQL for a product that was still in stealth.
+- Moved background work to Kafka, with retries for failed messages.
+- Deployed with Docker and Kubernetes, and tested the API and database before release.
 
 **Software Engineering Fellow — Headstarter AI**  
-July 2024 – September 2024 · San Francisco, CA (Hybrid)
+July 2024 – September 2024 · Remote
 
-- Shipped 8+ features in Python, Java, and JavaScript across Agile sprints, with 20+ code reviews and CI passing before merge.
-- Wrote unit, integration, and regression tests in a Git-based CI workflow to keep releases stable.
-- Tracked accuracy and latency on Claude and Gemini integrations and caught regressions before release.
+- Shipped 8+ features in Java, Python, and JavaScript and went through 20+ code reviews.
+- Wrote unit, integration, and regression tests that ran in CI.
+- Tested Gemini and Claude API responses for accuracy and latency before release.
 
-**Software Engineer Intern — KIT Solutions**  
-June 2022 – August 2022 · India (Remote)
+**Software Engineering Intern — KIT Solutions**  
+June 2022 – August 2022 · Surat, India
 
-- Built 5+ REST APIs in Java and Python against SQL databases and documented JSON contracts for other services.
-- Used logs, API paths, and automated API tests to find staging defects and fix them before release.
+- Built 5+ REST APIs in Java and Python on SQL databases, with tests for each endpoint.
 
 **President — GDG on Campus, CSUEB**  
 August 2024 – December 2026
