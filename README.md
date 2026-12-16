@@ -115,3 +115,11 @@ Hayward, CA · January 2023 – December 2026 · GPA 3.56 / 4.0
 
 **Gujarat Technological University** — Diploma in Information Technology  
 August 2019 – May 2022 · GPA 9.8 / 10
+
+## Certificates
+
+**AI Literacy — IBM SkillsBuild**  
+November 26, 2026 · [Certificate](./AI-Literacy-IBM-SkillsBuild.pdf) · [Verify](https://www.credly.com/go/aLu5bMpv)
+
+**Introduction to Generative AI Learning Path — Google Cloud**  
+August 2024
