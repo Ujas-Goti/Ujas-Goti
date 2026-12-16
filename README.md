@@ -99,7 +99,8 @@ June 2022 – August 2022 · Surat, India
 August 2024 – December 2026
 
 - Grew the chapter from 300 to 570 members and ran 11 workshops.
-- Taught a 7-session Google ADK workshop on building agents.
+- Taught a 7-session Google ADK workshop, and Mastering Google ADK for 40 people in September 2026.
+- Co-led the GMIS CAHSI machine learning workshop in Albuquerque in September 2026 for 500 attendees.
 
 **Co-Founder & Co-President — HackHayward**  
 June 2024 – Present
